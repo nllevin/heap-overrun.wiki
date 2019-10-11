@@ -18,7 +18,6 @@
     answers: {
       1: {
         id: 1,
-        title: "first answer title",
         body: "first answer body",
         question_id: 1,
         author_id: 2,
@@ -26,7 +25,6 @@
       },
       2: {
         id: 2,
-        title: "second answer title",
         body: "second answer body",
         question_id: 2,
         author_id: 1,
