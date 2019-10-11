@@ -21,7 +21,6 @@
 | id              | integer       | not null, primary key          |
 | title           | string        | not null, indexed, unique      |
 | body            | text          | not null                       |
-| views           | integer       | not null                       |
 | author_id       | integer       | not null, indexed, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
@@ -54,3 +53,16 @@
 * index on `[answer_id, voter_id], unique: true`
   * `answer_id` references `answers`
   * `voter_id` references `users`
+
+## `views`
+| column name     | data type     | details                        |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| question_id     | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+* index on `user_id`
+  * `user_id` references `users`
+* index on `question_id`
+  * `question_id` references `questions`
