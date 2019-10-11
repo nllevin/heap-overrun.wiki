@@ -6,13 +6,15 @@
         id: 1,
         title: "first question title",
         body: "first question body",
-        author_id: 1
+        author_id: 1,
+        answerIds: [1]
       },
       2: {
         id: 2,
         title: "second question title",
         body: "second question body",
-        author_id: 2
+        author_id: 2,
+        answerIds: [2]
       },
     },
     answers: {
