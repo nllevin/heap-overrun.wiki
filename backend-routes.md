@@ -22,11 +22,10 @@
   * `DELETE /api/questions/:question_id` - delete a question
 
 ### `answers`
+  * `GET /api/questions/:question_id/answers` - returns answers for a specific question
   * `POST /api/answers` - create an answer
   * `PATCH /api/answers/:answer_id` - edit an answer
   * `DELETE /api/answers/:answer_id` - delete an answer
-
-Note: `answers` does not include a `GET` route because answers will be rendered with `api/questions/show.json.jbuilder`. See [Sample State](https://github.com/nllevin/heap-overrun/wiki/sample-state).
 
 ### `votes`
   * `POST /api/votes` - create a vote
