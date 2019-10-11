@@ -7,6 +7,8 @@
         title: "first question title",
         body: "first question body",
         author_id: 1,
+        views: 7,
+        votes: 3,
         answerIds: [1]
       },
       2: {
@@ -14,6 +16,8 @@
         title: "second question title",
         body: "second question body",
         author_id: 2,
+        views: 12,
+        votes: 5,
         answerIds: [2]
       },
     },
