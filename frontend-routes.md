@@ -33,7 +33,7 @@ These routes, defined in `App`, will govern the components that render the main 
     * `QuestionShow`
       * `AnswerIndex`
         * `AnswerIndexItem`
-        * `AnswerForm`
+      * `AnswerForm`
   * `/answers/:answer_id/edit`
     * `AnswerForm`
   * `/search?q=query`
