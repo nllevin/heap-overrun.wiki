@@ -49,6 +49,7 @@
 | voter_id        | integer       | not null, indexed, foreign key |
 | votable_id      | integer       | not null, indexed, foreign key |
 | votable_type    | string        | not null, indexed              |
+| up              | boolean       | default: false
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * index on `[votable_id, voter_id, votable_type], unique: true`
