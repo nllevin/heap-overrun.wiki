@@ -31,4 +31,4 @@
   * `POST /api/votes` - create a vote
   * `DELETE /api/votes/:vote_id` - delete a vote
 
-Note: `votes` does not include a `GET` route because votes will be rendered with their answers with `api/questions/show.json.jbuilder`. See [Sample State](https://github.com/nllevin/heap-overrun/wiki/sample-state).
+Note: `votes` does not include a `GET` route because votes will be rendered with their questions or answers in `api/questions/show.json.jbuilder`. See [Sample State](https://github.com/nllevin/heap-overrun/wiki/sample-state).
