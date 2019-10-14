@@ -19,7 +19,7 @@ Heap Overrun, a Stack Overflow clone, is a question and answer site for computer
 * Logged in users can edit existing answers to questions
 
 ### 5. Search for Questions (1 day)
-* Users can search the text of questions and answers.
+* Users can search the title and body of questions.
 
 ### 6. Upvote/Downvote Answers (1 day)
 * Logged in users can upvote or downvote answers
