@@ -46,12 +46,13 @@
 | column name     | data type     | details                        |
 |-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
-| answer_id       | integer       | not null, indexed, foreign key |
 | voter_id        | integer       | not null, indexed, foreign key |
+| votable_id      | integer       | not null, indexed, foreign key |
+| votable_type    | string        | not null, indexed              |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* index on `[answer_id, voter_id], unique: true`
-  * `answer_id` references `answers`
+* index on `[votable_id, voter_id, votable_type], unique: true`
+  * `votable_id` references `questions` and `answers`
   * `voter_id` references `users`
 
 ## `views`
