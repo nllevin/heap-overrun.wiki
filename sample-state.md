@@ -64,7 +64,8 @@
     privileges: ["You must have 20 reputation to talk in chat"]
   },
   session: {
-    currentUserId: 2
+    currentUserId: 2,
+    filteredQuestionIds: [1]
   }
 }
 ```
