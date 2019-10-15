@@ -52,7 +52,7 @@
 | commentable_type| string        | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* index on `commentable_id`
+* index on `[commentable_type, commentable_id]`
   * `commentable_id` references `questions` and `answers`
 * index on `author_id`
   * `author_id` references `users`
@@ -67,7 +67,7 @@
 | up              | boolean       | default: false                 |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
-* index on `[votable_id, voter_id, votable_type], unique: true`
+* index on `[votable_type, votable_id, voter_id], unique: true`
   * `votable_id` references `questions` and `answers`
   * `voter_id` references `users`
 
