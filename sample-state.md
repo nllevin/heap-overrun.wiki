@@ -9,6 +9,8 @@
         author_id: 1,
         views: 7,
         votes: 3,
+        currentUserVote: "up",
+        currentUserVoteId: 1,
         answerIds: [1]
       },
       2: {
@@ -18,6 +20,8 @@
         author_id: 2,
         views: 12,
         votes: 5,
+        currentUserVote: "down",
+        currentUserVoteId: 2,
         answerIds: [2]
       },
     },
@@ -27,14 +31,18 @@
         body: "first answer body",
         question_id: 1,
         author_id: 2,
-        votes: 7
+        votes: 7,
+        currentUserVote: "up",
+        currentUserVoteId: 3
       },
       2: {
         id: 2,
         body: "second answer body",
         question_id: 2,
         author_id: 1,
-        votes: -3
+        votes: -3,
+        currentUserVote: "down",
+        currentUserVoteId: 4
       },
     },
     users: {
