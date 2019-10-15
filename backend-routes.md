@@ -27,6 +27,12 @@
   * `PATCH /api/answers/:answer_id` - edit an answer
   * `DELETE /api/answers/:answer_id` - delete an answer
 
+### `comments`
+  * `GET /api/comments` - returns information for comment index
+  * `POST /api/comments` - create a comment
+  * `PATCH /api/comments/:comment_id` - edit a comment
+  * `DELETE /api/comments/:comment_id` - delete a comment
+
 ### `votes`
   * `POST /api/votes` - create a vote
   * `DELETE /api/votes/:vote_id` - delete a vote
