@@ -53,12 +53,14 @@
       1: {
         id: 1,
         body: "first comment body",
-        author_id: 1
+        author_id: 1,
+        commentable_id: 1
       },
       2: {
         id: 2,
         body: "second comment body",
-        author_id: 1
+        author_id: 1,
+        commentable_id: 2
       }
     }
     users: {
