@@ -28,7 +28,8 @@
   * `DELETE /api/answers/:answer_id` - delete an answer
 
 ### `comments`
-  * `GET /api/comments` - returns information for comment index
+  * `GET /api/questions/:question_id/comments` - returns comments for a specific question
+  * `GET /api/answers/:answer_id/comments` - returns comments for a specific answer
   * `POST /api/comments` - create a comment
   * `PATCH /api/comments/:comment_id` - edit a comment
   * `DELETE /api/comments/:comment_id` - delete a comment
