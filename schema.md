@@ -42,6 +42,21 @@
 * index on `author_id`
   * `author_id` references `users`
 
+## `comments`
+| column name     | data type     | details                        |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| body            | text          | not null                       |
+| author_id       | integer       | not null, indexed, foreign key |
+| commentable_id  | integer       | not null, indexed, foreign key |
+| commentable_type| string        | not null                       |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+* index on `commentable_id`
+  * `commentable_id` references `questions` and `answers`
+* index on `author_id`
+  * `author_id` references `users`
+
 ## `votes`
 | column name     | data type     | details                        |
 |-----------------|---------------|--------------------------------|
@@ -49,7 +64,7 @@
 | voter_id        | integer       | not null, indexed, foreign key |
 | votable_id      | integer       | not null, indexed, foreign key |
 | votable_type    | string        | not null, indexed              |
-| up              | boolean       | default: false
+| up              | boolean       | default: false                 |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 * index on `[votable_id, voter_id, votable_type], unique: true`
@@ -60,7 +75,7 @@
 | column name     | data type     | details                        |
 |-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
-| user_id         | integer       | indexed, foreign key |
+| user_id         | integer       | indexed, foreign key           |
 | question_id     | integer       | not null, indexed, foreign key |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
