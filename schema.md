@@ -71,6 +71,29 @@
   * `votable_id` references `questions` and `answers`
   * `voter_id` references `users`
 
+## `tags`
+| column name     | data type     | details                        |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| title           | string        | not null, indexed              |
+| description     | text          |                                |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+* index on `title, unique: true`
+
+## `taggings`
+| column name     | data type     | details                        |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| tag_id          | integer       | not null, indexed, foreign key |
+| question_id     | integer       | not null, indexed, foreign key |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+* index on `[tag_id, question_id], unique: true`
+  * `tag_id` references `tags`
+* index on `question_id`
+  * `question_id` references `questions`
+
 ## `views`
 | column name     | data type     | details                        |
 |-----------------|---------------|--------------------------------|
