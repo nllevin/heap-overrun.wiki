@@ -42,3 +42,9 @@ Note: `votes` does not include a `GET` route because votes will be rendered with
 
 ### `views`
   * `POST /api/views` - create a view
+
+### `tags`
+  * `POST /api/tags` - create a tag
+
+### `taggings`
+Note: `taggings` has no routes because they will be created from QuestionsController.
