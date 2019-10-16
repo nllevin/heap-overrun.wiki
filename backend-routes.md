@@ -22,23 +22,24 @@
   * `DELETE /api/questions/:question_id` - delete a question
 
 ### `answers`
-  * `GET /api/questions/:question_id/answers` - returns answers for a specific question
   * `POST /api/answers` - create an answer
   * `PATCH /api/answers/:answer_id` - edit an answer
   * `DELETE /api/answers/:answer_id` - delete an answer
 
+Note: `answers` does not include a `GET` route because answers will be rendered with their questions in `api/questions/show.json.jbuilder`.
+
 ### `comments`
-  * `GET /api/questions/:question_id/comments` - returns comments for a specific question
-  * `GET /api/answers/:answer_id/comments` - returns comments for a specific answer
   * `POST /api/comments` - create a comment
   * `PATCH /api/comments/:comment_id` - edit a comment
   * `DELETE /api/comments/:comment_id` - delete a comment
+
+Note: `comments` does not include a `GET` route because comments will be rendered with their questions and answers in `api/questions/show.json.jbuilder`.
 
 ### `votes`
   * `POST /api/votes` - create a vote
   * `DELETE /api/votes/:vote_id` - delete a vote
 
-Note: `votes` does not include a `GET` route because votes will be rendered with their questions or answers in `api/questions/show.json.jbuilder`. See [Sample State](https://github.com/nllevin/heap-overrun/wiki/sample-state).
+Note: `votes` does not include a `GET` route because votes will be rendered with their questions and answers in `api/questions/show.json.jbuilder`.
 
 ### `views`
   * `POST /api/views` - create a view
