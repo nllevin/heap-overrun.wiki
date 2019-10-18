@@ -12,7 +12,8 @@
         currentUserVote: "up",
         currentUserVoteId: 1,
         answerIds: [1],
-        commentIds: [1]
+        commentIds: [1],
+        tagNames: ["ruby", "ruby-rails]
       },
       2: {
         id: 2,
@@ -24,7 +25,8 @@
         currentUserVote: "down",
         currentUserVoteId: 2,
         answerIds: [2],
-        commentIds: [2]
+        commentIds: [2],
+        tagNames: ["javascript", "reactjs]
       },
     },
     answers: {
