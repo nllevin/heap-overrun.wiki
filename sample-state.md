@@ -89,9 +89,10 @@
     sorting: "newest"
   },
   errors: {
-    login: ["Incorrect username/password configuration"],
-    form: ["Body cannot be blank"],
-    privileges: ["You must have 20 reputation to talk in chat"]
+    session: ["Incorrect username/password configuration"],
+    question: ["Title cannot be blank"],
+    answer: ["Body cannot be blank"],
+    comments: ["Body cannot be blank"]
   },
   session: {
     currentUserId: 2,
