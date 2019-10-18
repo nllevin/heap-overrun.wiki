@@ -45,6 +45,7 @@ Note: `votes` does not include a `GET` route because votes will be rendered with
   * `POST /api/views` - create a view
 
 ### `tags`
+  * `GET /api/tags` - returns information to autocomplete tag search
   * `POST /api/tags` - create a tag
 
 ### `taggings`
